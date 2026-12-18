@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Construction &amp; Facility Management in Lagos | G&amp;E Engineering</title>
+<meta name="description" content="G &amp; E Engineering Services Limited provides commercial fit-outs, construction, MEP installation and facility maintenance in Lagos and across Nigeria.">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/mobile.css">
+<style>
+.ge-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:28px var(--pad);background:#f2f7f6}
+.ge-highlights a{display:flex;gap:16px;position:relative;isolation:isolate;overflow:hidden;padding:32px 24px;color:#fff;background:#072e4d;border-radius:6px 28px 6px 6px;border-bottom:4px solid #329447}
+.ge-highlights img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;opacity:.24;z-index:-1;transition:transform .5s}
+.ge-highlights a:hover img{transform:scale(1.06)}
+.ge-highlights .ge-num{font-size:28px;font-weight:bold;color:#94eab0;line-height:1}
+.ge-highlights strong{font-size:clamp(19px,1.5vw,26px);line-height:1.22}
+.ge-highlights p{margin:12px 0 0;color:white;font-size:16px;line-height:1.6}
+.ge-approach{display:grid;grid-template-columns:1.2fr 1fr;gap:5vw;align-items:center;background:#f3f8f6}
+.ge-statement{text-align:center}
+.ge-statement small{justify-content:center}
+.ge-statement small::after{content:"";width:36px;height:3px;background:#339752}
+.ge-statement h2{font-size:clamp(29px,3.2vw,58px);line-height:1.1}
+.ge-statement p{max-width:54ch;margin:0 auto 22px}
+.ge-statement .ge-mark{display:block;width:min(245px,78%);height:auto;margin:auto;mix-blend-mode:multiply}
+.ge-purpose{background:#072e4d;padding:clamp(24px,3vw,62px);border-radius:8px 55px 8px 8px}
+.ge-purpose h3{color:#93e4aa;margin:0 0 12px}
+.ge-purpose p{margin:0;color:white}
+.ge-purpose div+div{border-top:1px solid #ffffff40;margin-top:26px;padding-top:26px}
+.ge-values-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ge-values-grid>div{border:1px solid #dbe6e1;padding:26px;border-radius:12px;transition:box-shadow .3s,border-color .3s}
+.ge-values-grid>div:hover{box-shadow:0 12px 28px #06264014;border-color:#268944}
+.ge-values-grid b{color:#177038;background:#edf7f0;padding:8px 11px;border-radius:9px;display:inline-block}
+.ge-values-grid h3{margin:16px 0 10px}
+.ge-values-grid p{margin:0}
+.ge-strengths{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center;margin-top:5vw;border-top:1px solid #dbe6e1;padding-top:4vw}
+.ge-strengths ul{margin:0;padding:0;list-style:none}
+.ge-strengths li{display:flex;gap:14px;font-weight:600;padding:12px 0;border-bottom:1px solid #dbe6e1}
+.ge-strengths li::before{content:'✓';color:#23823e}
+@media(max-width:950px){.ge-approach,.ge-strengths{grid-template-columns:1fr;gap:32px}.ge-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ge-strengths{margin-top:44px;padding-top:44px}}
+@media(max-width:600px){.ge-values-grid{grid-template-columns:1fr}}
+
+.ge-numbers{color:white;text-align:center;background:linear-gradient(#042340de,#042340e8),url('assets/towers.webp') center 65%/cover}
+.ge-numbers h2{margin:0 0 40px;color:white}
+.ge-numbers dl{display:grid;grid-template-columns:repeat(4,1fr);margin:0}
+.ge-numbers dl div{display:flex;flex-direction:column-reverse;justify-content:end;padding:12px;border-left:1px solid #ffffff40}
+.ge-numbers dl div:first-child{border:0}
+.ge-numbers dd{margin:0 0 12px;font-size:clamp(42px,5vw,76px);font-weight:bold;line-height:1;color:#9af0b4;font-variant-numeric:tabular-nums}
+.ge-numbers dt{font-size:clamp(15px,1.35vw,22px);line-height:1.3}
+.ge-photos{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;max-width:1190px;margin:auto}
+.ge-photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.ge-client-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:60px 0 22px}
+.ge-client-title h2{margin:0}
+.ge-toggle{font-size:14px;border:1px solid #b6cfbd;border-radius:6px;padding:9px;color:#155f2b}
+.ge-window{overflow:hidden}
+.ge-brands{display:flex;flex-wrap:wrap;justify-content:center;align-items:center}
+.ge-brands img{width:165px;max-width:45%;height:88px;padding:15px 20px;object-fit:contain}
+@media(prefers-reduced-motion:no-preference){
+.ge-track.ge-moving{display:flex;width:max-content;animation:geLoop 48s linear infinite}
+.ge-moving .ge-brands{flex-wrap:nowrap}
+.ge-moving .ge-brands img{flex:none}
+.ge-track.ge-paused,.ge-window:hover .ge-track{animation-play-state:paused}
+@keyframes geLoop{to{transform:translateX(-50%)}}
+}
+@media(prefers-reduced-motion:reduce){
+.ge-brands[aria-hidden],.ge-toggle{display:none}
+.ge-highlights a:hover img{transform:none}
+}
+@media(max-width:1000px){
+.ge-highlights{grid-template-columns:1fr}
+.ge-photos{grid-template-columns:repeat(3,1fr);max-width:590px}
+}
+@media(max-width:680px){
+.ge-numbers dl{grid-template-columns:1fr 1fr;row-gap:22px}
+.ge-numbers dl div:nth-child(odd){border-left:0}
+.ge-numbers dl div{justify-content:flex-end}
+.ge-photos{gap:7px}
+.ge-highlights a{padding:24px 16px;gap:10px}
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+    const panel = document.querySelector('.ge-numbers');
+    if(panel && !reduce.matches && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+            if(!entries.some(e => e.isIntersecting)) return;
+            observer.disconnect();
+            const start = performance.now();
+            const counters = panel.querySelectorAll('[data-ge-count]');
+            function tick(now) {
+                const t = Math.max(0,Math.min(1,(now-start)/1350));
+                counters.forEach(el => el.textContent = Math.round(Number(el.dataset.geCount)*(1-(1-t)**3)));
+                if(t<1) requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+        });
+        observer.observe(panel);
+    }
+    const track = document.querySelector('.ge-track');
+    const button = document.querySelector('.ge-toggle');
+    if(track && button && !reduce.matches) {
+        const copy = track.firstElementChild.cloneNode(true);
+        copy.setAttribute('aria-hidden','true');
+        track.append(copy);
+        track.classList.add('ge-moving');
+        button.hidden=false;
+        button.onclick=()=>{
+            button.textContent=track.classList.toggle('ge-paused')?'Play logos':'Pause logos';
+        };
+    }
+});
+</script>
+<script>
+    document.documentElement.classList.add("js");
+</script>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; base-uri 'none'">
+<style>
+#ge-apply button[type=submit],#enquiry button[type=submit]{opacity:.75;pointer-events:none;white-space:normal;height:auto;min-height:52px}
+#review-note{font:600 13px/1.45 Arial;text-align:center;color:#fff;background:#072e4d;padding:8px 12px}
+</style>
+<script>
+document.addEventListener('submit',e=>{if(e.target.method!=='dialog'){e.preventDefault();e.stopImmediatePropagation()}},true);
+document.addEventListener('DOMContentLoaded',()=>{
+ document.querySelectorAll('#enquiry button[type=submit],#ge-apply button[type=submit]').forEach(b=>b.disabled=true);
+});
+</script></head>
+<body id="home"><div id="review-note">G&amp;E design preview · Forms and portal are offline</div>
+<header>
+<a href="#home"><img src="assets/logo.png" alt="G and E Engineering home"></a>
+<button
+    type="button"
+    class="menu"
+    aria-controls="links"
+    aria-expanded="false"
+    aria-label="Toggle navigation menu"
+>
+    Menu
+</button>
+<nav id="links" aria-label="Main">
+
+    <a href="#home">
+        Home
+    </a>
+
+    <a href="#about">
+        About Us
+    </a>
+
+    <a href="#services">
+        Services
+    </a>
+
+    <a href="#projects">
+        Projects
+    </a>
+
+    <a href="careers.html">
+        Careers
+    </a>
+
+    <a href="contact.html">Contact</a>
+
+</nav>
+<button class="button" id="portal">Client Portal <span>→</span></button>
+</header>
+<main>
+<div class="hero">
+<div class="copy reveal reveal-left">
+<small>G &amp; E Engineering Services Limited</small>
+<h1>Expertise You<br>Can <em>Build On</em></h1>
+<p>Our engineers design, build and maintain commercial and residential spaces in Nigeria, from the first drawings to ongoing care.</p>
+<div class="actions"><a class="button" href="#projects">View Projects <span>→</span></a><a class="button outline" href="#about">Meet the Team</a></div>
+</div>
+<div class="frame hero-image"><img src="assets/towers.webp" fetchpriority="high" alt="Three G and E team members reviewing plans on site"></div>
+</div>
+<div class="strip">
+
+    
+        <a href="#construction">
+            <b>01</b>
+            Construction & Project Management            <span>↓</span>
+        </a>
+
+    
+        <a href="#mep">
+            <b>02</b>
+            Engineering & MEP Services            <span>↓</span>
+        </a>
+
+    
+        <a href="#maintenance">
+            <b>03</b>
+            Facility Management            <span>↓</span>
+        </a>
+
+    
+</div>
+<!-- ABOUT US SECTION -->
+
+<!-- COMPANY INFORMATION -->
+
+<section id="about" class="split">
+    <img src="assets/team.webp" alt="Three G&E team members reviewing plans on site" loading="lazy">
+    <div>
+        <small>Who we are</small>
+        <h2>Meet the <em>team</em></h2>
+        <p>G &amp; E Engineering Services Limited was incorporated in Nigeria in 2018. Based in Victoria Island, Lagos, we design, build, furnish and maintain commercial and residential spaces.</p>
+        <p>Our engineers, project managers and facilities specialists work with individuals and businesses, from planning an office fit-out to maintaining the systems that keep the building running.</p>
+        <a class="button" href="#approach">Our Approach <span>↓</span></a>
+    </div>
+</section>
+<section id="approach" class="ge-approach">
+    <div class="ge-statement">
+        <small>Our Approach</small>
+        <h2>We're Value-Driven<br>&amp; Passionate about<br><em>what we do!</em></h2>
+        <p>Our collective desire to consistently meet the needs of our clients is our competitive strength – we pride in our passion to deliver quality services to our clients.</p>
+            <img class="ge-mark" src="assets/ge-media/mark.jpeg" alt="G&E signature" loading="lazy">
+    </div>
+    <div class="ge-purpose">
+        <div><h3>Our Vision</h3><p>To be the first choice in Nigeria for organisations looking for a partner to manage and improve their workplaces.</p></div>
+        <div><h3>Our Mission</h3><p>To use engineering expertise and technology to make buildings more comfortable, efficient and reliable for the people who use them.</p></div>
+    </div>
+</section>
+<section class="ge-values" id="values">
+    <small>Our core values</small>
+    <h2>What we <em>stand for</em></h2>
+    <div class="ge-values-grid">
+            <div><b>01</b><h3>Partnership</h3><p>We work with clients and contractors to agree on the scope, budget and schedule.</p></div>
+            <div><b>02</b><h3>Accountability</h3><p>We take responsibility for our decisions and follow through on commitments.</p></div>
+            <div><b>03</b><h3>Mutual Respect</h3><p>We listen to the people who design, build, manage and use each space.</p></div>
+            <div><b>04</b><h3>Sustainability</h3><p>We consider energy use, durability and maintenance when selecting materials and equipment.</p></div>
+            <div><b>05</b><h3>Loyalty</h3><p>We support our clients as their buildings and business needs change.</p></div>
+            <div><b>06</b><h3>Ethics</h3><p>We communicate honestly about costs, constraints and the work involved.</p></div>
+        </div>
+    <div class="ge-strengths">
+        <div><small>Our strengths</small><h2>Areas of <em>Excellence</em></h2><a class="link" href="#services">Explore our services →</a></div>
+        <ul>
+                    <li>Quality</li>
+                    <li>Customer Relations</li>
+                    <li>Responsiveness</li>
+                    <li>Resource Management</li>
+                    <li>Process &amp; Standards Improvement</li>
+                </ul>
+    </div>
+</section>
+    
+
+
+<!-- SERVICES SECTION -->
+
+<section id="services">
+
+    <small>What we do</small>
+
+    <h2>Our services</h2>
+
+   <div class="cards">
+
+    
+        <article
+            id="construction"
+            class="reveal reveal-up delay-1"
+        >
+
+            <div class="service-card">
+
+                <div class="service-image">
+
+                    <img
+                        src="assets/crew.webp"
+                        alt="Construction &amp; Project Management"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Construction &amp; Project Management</h3>
+
+                    <p>We coordinate office fit-outs, renovations and new builds, including partitions, ceilings, flooring, lighting and glazed façades.</p>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    
+        <article
+            id="mep"
+            class="reveal reveal-up delay-2"
+        >
+
+            <div class="service-card">
+
+                <div class="service-image">
+
+                    <img
+                        src="assets/fitout.webp"
+                        alt="Engineering &amp; MEP Services"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Engineering &amp; MEP Services</h3>
+
+                    <p>We design and install electrical, plumbing and ventilation systems, along with fire protection, backup power and building automation.</p>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    
+        <article
+            id="maintenance"
+            class="reveal reveal-up delay-3"
+        >
+
+            <div class="service-card">
+
+                <div class="service-image">
+
+                    <img
+                        src="assets/support.webp"
+                        alt="Facility Management"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Facility Management</h3>
+
+                    <p>We plan preventive maintenance, respond to faults and coordinate cleaning, security, landscaping and energy management.</p>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    
+</div>
+
+</section>
+<!-- =========================================
+     PROJECT GALLERY
+========================================= -->
+<!-- COMPANY STATISTICS -->
+
+<section class="ge-numbers" aria-labelledby="ge-title">
+    <h2 id="ge-title">Our Numbers</h2>
+    <dl>
+            <div>
+            <dt>Projects</dt>
+            <dd><strong data-ge-count="23">23</strong></dd>
+        </div>
+            <div>
+            <dt>Years of Experience</dt>
+            <dd><strong data-ge-count="42">42</strong></dd>
+        </div>
+            <div>
+            <dt>Engineers</dt>
+            <dd><strong data-ge-count="21">21</strong></dd>
+        </div>
+            <div>
+            <dt>Clients</dt>
+            <dd><strong data-ge-count="12">12</strong></dd>
+        </div>
+        </dl>
+</section>
+
+<style>
+#projects .ge-filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:24px 0}
+#projects .ge-filters[hidden],#projects .project-item[hidden]{display:none!important}
+#projects .ge-filters button{font-family:inherit;font-size:14px;font-weight:600;line-height:1.3;color:#072e4d;background:white;border:1px solid #baccc5;border-radius:24px;padding:12px 18px;cursor:pointer;min-height:44px}
+#projects .ge-filters button:hover{border-color:#23823e}
+#projects .ge-filters button[aria-pressed=true]{color:white;background:#072e4d;border-color:#072e4d}
+#projects button:focus-visible{outline:3px solid #23823e;outline-offset:3px}
+#projects .ge-count{font-size:14px;color:#435d68;margin-left:auto}
+#projects .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#projects .project-item{min-width:0}
+#projects .project-card{position:relative;display:block;width:100%;aspect-ratio:1.22;height:auto;overflow:hidden;padding:0;border:0;border-radius:16px;cursor:zoom-in;background:#072e4d;color:white;text-align:left}
+#projects .project-card img{width:100%;height:100%;object-fit:cover;display:block}
+#projects .project-overlay{position:absolute;inset:0;background:linear-gradient(transparent 25%,rgba(4,26,44,.94))}
+#projects .project-info{position:absolute;left:6%;right:5%;bottom:8%;display:grid;gap:6px;color:white}
+#projects .project-category{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#fff}
+#projects .project-title{font-size:clamp(19px,1.55vw,26px);line-height:1.15;font-weight:700;color:white}
+#projects .project-expand{position:absolute;top:14px;right:14px}
+@media(max-width:1050px){#projects .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#projects .project-grid{grid-template-columns:1fr}#projects .ge-count{width:100%}#projects .ge-filters button{padding:10px 12px}}
+</style>
+<section id="projects" aria-labelledby="ge-project-title">
+ <small>Our Work</small>
+ <h2 id="ge-project-title">Selected <em>Projects</em></h2>
+ <p class="projects-description">Explore our work from construction through to the finishing touches.</p>
+ <div class="ge-filters" role="group" aria-label="Filter project photos" hidden>
+   <button type="button" data-filter="all" aria-pressed="true">All</button>
+   <button type="button" data-filter="office" aria-pressed="false">Office Fit-Outs</button>
+   <button type="button" data-filter="systems" aria-pressed="false">Installations</button>
+   <button type="button" data-filter="build" aria-pressed="false">Construction &amp; Finishes</button>
+  <output class="ge-count" aria-live="polite">8 photos</output>
+ </div>
+ <div class="project-grid">
+  <div class="project-item">
+  <button type="button" class="project-card" data-category="office" data-title="Boardroom Fit-Out" aria-haspopup="dialog">
+   <img loading="lazy" src="assets/boardroom.webp" alt="Timber conference table and chairs beside a blue feature wall">
+   <span class="project-overlay"></span>
+   <span class="project-info">
+    <span class="project-category">Office Fit-Outs</span>
+    <span class="project-title">Boardroom Fit-Out</span>
+   </span>
+   <span class="project-expand" aria-hidden="true">↗</span>
+  </button>
+ </div>
+  <div class="project-item">
+  <button type="button" class="project-card" data-category="systems" data-title="Ceiling Installation" aria-haspopup="dialog">
+   <img loading="lazy" src="assets/ge-media/project-268.jpg" alt="Technician on a ladder working above an office ceiling">
+   <span class="project-overlay"></span>
+   <span class="project-info">
+    <span class="project-category">Installations</span>
+    <span class="project-title">Ceiling Installation</span>
+   </span>
+   <span class="project-expand" aria-hidden="true">↗</span>
+  </button>
+ </div>
+  <div class="project-item">
+  <button type="button" class="project-card" data-category="build" data-title="Exterior Construction" aria-haspopup="dialog">
+   <img loading="lazy" src="assets/ge-media/project-297.jpg" alt="Scaffolding around a two-storey building during construction">
+   <span class="project-overlay"></span>
+   <span class="project-info">
+    <span class="project-category">Construction &amp; Finishes</span>
+    <span class="project-title">Exterior Construction</span>
+   </span>
+   <span class="project-expand" aria-hidden="true">↗</span>
+  </button>
+ </div>
+  <div class="project-item">
+  <button type="button" class="project-card" data-category="office" data-title="Office Interiors" aria-haspopup="dialog">
+   <img loading="lazy" src="assets/interior.webp" alt="Office corridor with glazed partitions and workstations">
+   <span class="project-overlay"></span>
+   <span class="project-info">
+    <span class="project-category">Office Fit-Outs</span>
+    <span class="project-title">Office Interiors</span>
+   </span>
+   <span class="project-expand" aria-hidden="true">↗</span>
+  </button>
+ </div>
+  <div class="project-item">
+  <button type="button" class="project-card" data-category="build" data-title="Finished Exterior" aria-haspopup="dialog">
+   <img loading="lazy" src="assets/ge-media/project-296.jpg" alt="Completed exterior with an arched entrance and paved driveway">
+   <span class="project-overlay"></span>
+   <span class="project-info">
+    <span class="project-category">Construction &amp; Finishes</span>
+    <span class="project-title">Finished Exterior</span>
+   </span>
+   <span class="project-expand" aria-hidden="true">↗</span>
+  </button>
+ </div>
+  <div class="project-item">
+  <button type="button" class="project-card" data-category="systems" data-title="Recessed Lighting" aria-haspopup="dialog">
+   <img loading="lazy" src="assets/ge-media/project-251.jpg" alt="Recessed ceiling lights above a commercial space under construction">
+   <span class="project-overlay"></span>
+   <span class="project-info">
+    <span class="project-category">Installations</span>
+    <span class="project-title">Recessed Lighting</span>
+   </span>
+   <span class="project-expand" aria-hidden="true">↗</span>
+  </button>
+ </div>
+  <div class="project-item">
+  <button type="button" class="project-card" data-category="build" data-title="Staircase Finishes" aria-haspopup="dialog">
+   <img loading="lazy" src="assets/ge-media/project-295.jpg" alt="Dark staircase with a metal handrail beside a patterned wall">
+   <span class="project-overlay"></span>
+   <span class="project-info">
+    <span class="project-category">Construction &amp; Finishes</span>
+    <span class="project-title">Staircase Finishes</span>
+   </span>
+   <span class="project-expand" aria-hidden="true">↗</span>
+  </button>
+ </div>
+  <div class="project-item">
+  <button type="button" class="project-card" data-category="build" data-title="Entrance Hall" aria-haspopup="dialog">
+   <img loading="lazy" src="assets/ge-media/project-298.jpg" alt="Finished entrance hall with a staircase and white panelled door">
+   <span class="project-overlay"></span>
+   <span class="project-info">
+    <span class="project-category">Construction &amp; Finishes</span>
+    <span class="project-title">Entrance Hall</span>
+   </span>
+   <span class="project-expand" aria-hidden="true">↗</span>
+  </button>
+ </div>
+  </div>
+</section>
+<script>
+function setupGEFilters(onChange) {
+    const cards = Array.from(document.querySelectorAll('#projects .project-card'));
+    const bar = document.querySelector('#projects .ge-filters');
+    const buttons = bar.querySelectorAll('[data-filter]');
+    bar.hidden = false;
+    buttons.forEach(button => button.addEventListener('click', () => {
+        const category = button.dataset.filter;
+        const visible = cards.filter(card => {
+            const match = category === 'all' || card.dataset.category === category;
+            card.parentElement.hidden = !match;
+            return match;
+        });
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        bar.querySelector('output').textContent = visible.length + (visible.length === 1 ? ' photo' : ' photos');
+        onChange(visible);
+    }));
+    return cards;
+}
+</script>
+<!-- ORIGINAL GALLERY AND CLIENT LOGOS -->
+
+<section class="ge-showcase" aria-label="Gallery and clients">
+    <small>On site</small>
+    <h2>Gallery</h2>
+    <div class="ge-photos">
+                <img src="assets/ge-media/site0.jpeg" alt="Technician working overhead" loading="lazy">
+                <img src="assets/ge-media/site1.jpeg" alt="Fire extinguisher inspection" loading="lazy">
+                <img src="assets/ge-media/site2.jpeg" alt="Team briefing" loading="lazy">
+                <img src="assets/ge-media/site3.jpeg" alt="Technician demonstrating equipment" loading="lazy">
+                <img src="assets/ge-media/site4.jpeg" alt="Two technicians working on a wall panel" loading="lazy">
+                <img src="assets/ge-media/site5.jpeg" alt="Technicians at a doorway" loading="lazy">
+            </div>
+    <div class="ge-client-title">
+        <h2>Our Clients</h2>
+        <button type="button" class="ge-toggle" hidden>Pause logos</button>
+    </div>
+    <div class="ge-window">
+        <div class="ge-track">
+            <div class="ge-brands">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/broll.png" alt="Broll">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/sasol.png" alt="Sasol">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/team-offshore.png" alt="Team Offshore">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/quick-fix.jpeg" alt="Quick Fix">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/rif-trust.png" alt="RIF Trust">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/cisco.png" alt="Cisco">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/ericsson.png" alt="Ericsson">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/rmb.png" alt="RMB">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/axxela.png" alt="Axxela">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/diageo.png" alt="Diageo">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/wings.png" alt="Wings">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/excel.png" alt="Excel">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/paramount.png" alt="Paramount">
+                            <img loading="lazy" decoding="async" src="assets/ge-media/sony-music.png" alt="Sony Music">
+                        </div>
+        </div>
+    </div>
+</section>
+<!-- CAREERS SECTION -->
+
+</main>
+<!-- WEBSITE FOOTER -->
+
+<style>
+footer.gef{display:block;background:#062940;color:#fff;padding:0 var(--pad,7vw);font:16px/1.65 Arial,sans-serif;text-align:left}
+.gef .gef-wrap{max-width:1480px;margin:auto}
+.gef .gef-top,.gef .gef-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.gef .gef-top{padding:clamp(34px,4vw,65px) 0;border-bottom:1px solid #365366}
+.gef .gef-top h2{font:700 clamp(30px,3.5vw,56px)/1.12 Arial,sans-serif;letter-spacing:-.045em;color:#fff;margin:0}
+.gef .gef-top em{color:#89dda5;font-style:normal}
+.gef a{color:inherit;text-decoration:none}
+.gef a:hover,.gef a:focus-visible{color:#98edb1;text-decoration:underline;text-underline-offset:5px}
+.gef a:focus-visible{outline:3px solid #98edb1;outline-offset:4px}
+.gef a.gef-action{display:inline-flex;align-items:center;justify-content:center;gap:24px;padding:14px 22px;background:#91e4aa;border-radius:7px;color:#062940;font-weight:700}
+.gef a.gef-action:hover{background:#bcf8ce;text-decoration:none}
+.gef .gef-columns{display:grid;grid-template-columns:1.4fr .95fr 1fr 1.15fr;gap:3vw;padding:clamp(34px,4vw,65px) 0;color:#dce9ef}
+.gef .gef-columns>div{min-width:0;overflow-wrap:anywhere}
+.gef .gef-columns h3{font:700 13px/1.4 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:#91e4aa;margin:0 0 17px}
+.gef .gef-columns a{display:table;padding:4px 0}
+.gef .gef-columns a.gef-logo{background:#fff;padding:10px 14px;border-radius:6px}
+.gef .gef-logo img{width:118px;height:auto;max-width:100%;display:block}
+.gef .gef-columns p{max-width:28ch;margin:18px 0 0;color:#dce9ef;font-size:15px}
+.gef address{font:inherit;margin:0 0 10px}
+.gef .gef-columns .gef-hiring{color:#98edb1;font-weight:bold}
+.gef .gef-social{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;margin-top:12px}
+.gef .gef-end{border-top:1px solid #365366;color:#c2d5e0;padding:22px 0;font-size:14px}
+.gef .gef-end a{padding:8px 0;color:white}
+@media(max-width:1000px){.gef .gef-columns{grid-template-columns:1fr 1fr;gap:36px}}
+@media(max-width:600px){.gef .gef-columns{grid-template-columns:1fr;gap:30px}.gef .gef-columns a{padding:8px 0}.gef .gef-columns h3{margin-bottom:10px}.gef .gef-end{gap:8px}}
+</style>
+<footer class="gef" id="contact">
+ <div class="gef-wrap">
+  <div class="gef-top">
+   <h2>Planning a project?<br><em>Talk to our team.</em></h2>
+   <a class="gef-action" href="contact.html#enquiry">Send an enquiry <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" style="vertical-align:middle"><path d="M2 14L14 2M3 2H14V13" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
+  </div>
+  <div class="gef-columns">
+   <div>
+    <a class="gef-logo" href="index.html"><img src="assets/logo.png" alt="G and E Engineering home" loading="lazy"></a>
+    <p>Construction, engineering and facility management services across Nigeria.</p>
+       </div>
+   <div>
+    <h3>Explore</h3>
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About Us</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="careers.html" class="gef-hiring">Careers · We’re hiring</a>
+    <a href="contact.html">Contact Us</a>
+   </div>
+   <div>
+    <h3>Contact</h3>
+    <a href="tel:+2349161212918">+234 916 121 2918</a>
+    <a href="tel:+2348070520182">+234 807 052 0182</a>
+    <a href="mailto:info@gneeng.com">info@gneeng.com</a>
+   </div>
+   <div>
+    <h3>Lagos office</h3>
+    <address>1st Floor, Capwire House<br>19 Sinari Daranijo Street<br>Victoria Island, Lagos<br>Nigeria</address>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Capwire+House%2C+19+Sinari+Daranijo+Street%2C+Victoria+Island%2C+Lagos%2C+Nigeria" target="_blank" rel="noopener noreferrer">Get directions <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" style="vertical-align:middle"><path d="M2 14L14 2M3 2H14V13" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
+   </div>
+  </div>
+  <div class="gef-end">
+   <div>© 2026 G &amp; E Engineering Services Limited. All rights reserved.</div>
+   <a href="#top">Back to top ↑</a>
+  </div>
+ </div>
+</footer>
+<!-- =========================================
+     PROJECT LIGHTBOX
+========================================= -->
+
+<!-- =========================================
+     CLIENT PORTAL
+========================================= -->
+
+<dialog id="portalDialog" aria-labelledby="dialogTitle">
+
+    <h3 id="dialogTitle">
+        Client Portal
+    </h3>
+
+    <p>
+        Online access is coming soon.
+        For maintenance enquiries, contact
+
+        <a class="link" href="mailto:info@gneeng.com">
+            info@gneeng.com
+        </a>.
+    </p>
+
+    <form method="dialog">
+
+        <button class="button">
+            Close
+        </button>
+
+    </form>
+
+</dialog>
+
+
+<!-- =========================================
+     PROJECT LIGHTBOX
+========================================= -->
+
+<dialog
+    id="projectLightbox"
+    aria-labelledby="lightboxTitle"
+>
+
+    <div class="lightbox-container">
+
+        <button
+            type="button"
+            class="lightbox-close"
+            aria-label="Close gallery"
+            autofocus
+        >
+            &times;
+        </button>
+
+        <button
+            type="button"
+            class="lightbox-prev"
+            aria-label="Previous project"
+        >
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightboxImage"
+                alt=""
+            >
+
+            <h3 id="lightboxTitle"></h3>
+
+            <p
+                id="lightboxCounter"
+                aria-live="polite"
+            ></p>
+
+        </div>
+
+        <button
+            type="button"
+            class="lightbox-next"
+            aria-label="Next project"
+        >
+            &#10095;
+        </button>
+
+    </div>
+
+</dialog>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script>
+
+    const menu = document.querySelector('.menu');
+
+    const toggle = state =>
+        menu.setAttribute('aria-expanded', String(state));
+
+    menu.onclick = () =>
+        toggle(menu.getAttribute('aria-expanded') !== 'true');
+
+    document.querySelector('nav').onclick = () =>
+        toggle(false);
+
+    document.addEventListener('keydown', event => {
+
+        if (event.key === 'Escape') {
+            toggle(false);
+        }
+
+    });
+
+    document.getElementById('portal').onclick = () => {
+
+        document.getElementById('portalDialog').showModal();
+
+    };
+
+</script>
+
+<script src="assets/main.js"></script>
+
+</body>
+</html>
